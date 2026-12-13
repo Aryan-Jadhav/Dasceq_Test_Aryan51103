@@ -31,6 +31,10 @@ namespace VRAssessment.Interaction
                  "(child '<shape>_mirror'). One HandGrabInteractable serves one hand once it has poses, so Lock() must disable both.")]
         [SerializeField] private HandGrabInteractable _mirrorHandGrabInteractable;
 
+        [Tooltip("Optional: the extra child 'HandGrabInteractable' on the shape. Lock() disables it too, " +
+                 "so a placed shape cannot be pulled out of its socket.")]
+        [SerializeField] private HandGrabInteractable _extraHandGrabInteractable;
+
         [Header("Physics & visuals")]
         [SerializeField] private Rigidbody _rigidbody;
         [SerializeField] private Renderer _renderer;
@@ -142,6 +146,7 @@ namespace VRAssessment.Interaction
             _isLocked = true;
             if (_handGrabInteractable != null) _handGrabInteractable.enabled = false;
             if (_mirrorHandGrabInteractable != null) _mirrorHandGrabInteractable.enabled = false;
+            if (_extraHandGrabInteractable != null) _extraHandGrabInteractable.enabled = false;
             if (_grabInteractable != null) _grabInteractable.enabled = false;
             if (_distanceGrabInteractable != null) _distanceGrabInteractable.enabled = false;
             AcquireKinematic();
@@ -154,6 +159,7 @@ namespace VRAssessment.Interaction
             ReleaseKinematic();
             if (_handGrabInteractable != null) _handGrabInteractable.enabled = true;
             if (_mirrorHandGrabInteractable != null) _mirrorHandGrabInteractable.enabled = true;
+            if (_extraHandGrabInteractable != null) _extraHandGrabInteractable.enabled = true;
             if (_grabInteractable != null) _grabInteractable.enabled = true;
             if (_distanceGrabInteractable != null) _distanceGrabInteractable.enabled = true;
         }

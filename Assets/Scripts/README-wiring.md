@@ -24,6 +24,7 @@ On the root of `Assets/Prefabs/Shape_Cube.prefab`, `Shape_Sphere.prefab` and `Sh
 | 3 | Hand Grab Interactable | the **HandGrabInteractable** on the same root | AUTO |
 | 4 | Grab Interactable | the **GrabInteractable** on the same root | AUTO |
 | 5 | Mirror Hand Grab Interactable | child `<Shape>_mirror` › **HandGrabInteractable** (left hand, made by the mirror button) | **YOU** (MANUAL-STEPS §1 step 13) |
+| 5b | Extra Hand Grab Interactable | child **HandGrabInteractable** (Lock() disables it too) | setup (`ExtraGrabWiring`) |
 | 6 | Rigidbody | the **Rigidbody** on the same root | AUTO |
 | 7 | Renderer | `Visual` child › **MeshRenderer** | AUTO |
 | 8 | Return To Origin | the **ReturnToOrigin** on the same root | AUTO *opt* |

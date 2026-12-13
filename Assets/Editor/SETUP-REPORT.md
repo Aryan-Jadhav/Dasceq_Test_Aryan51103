@@ -1,9 +1,9 @@
 # VR setup report (generated)
 
-Last run: 2026-12-12 16:49:09. This file is overwritten on every run that does work.
+Last run: 2026-12-13 10:39:51. This file is overwritten on every run that does work.
 
-- Ran: ButtonColorFeedback, RayCanvas, PlaceholderAudio
-- Skipped (already done): PlayerSettings, GraphicsApis, XRManagement, OpenXRFeatures, OVRProjectConfig, URPAssets, GraphicsQuality, TMPEssentials, Materials, DoorAnimation, ShapePrefabs, SocketPrefabs, MainScene
+- Ran: ExtraGrabWiring
+- Skipped (already done): PlayerSettings, GraphicsApis, XRManagement, OpenXRFeatures, OVRProjectConfig, URPAssets, GraphicsQuality, TMPEssentials, Materials, DoorAnimation, ShapePrefabs, SocketPrefabs, MainScene, ButtonColorFeedback, RayCanvas, PlaceholderAudio
 - Deferred: none
 - Blocked: none
 - Failed: none

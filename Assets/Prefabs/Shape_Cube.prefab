@@ -618,6 +618,7 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+  _fallZone: {fileID: 0}
 --- !u!114 &2724641108818292873
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -636,6 +637,7 @@ MonoBehaviour:
   _grabInteractable: {fileID: 5619475735354099505}
   _distanceGrabInteractable: {fileID: 6584308694061564742}
   _mirrorHandGrabInteractable: {fileID: 0}
+  _extraHandGrabInteractable: {fileID: 1098647743065610213}
   _rigidbody: {fileID: 2439995775622256281}
   _renderer: {fileID: 5598024126105737055}
   _returnToOrigin: {fileID: 5787220431610253222}

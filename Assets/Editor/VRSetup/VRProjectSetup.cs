@@ -59,6 +59,7 @@ namespace VRAssessment.EditorSetup
             new Step("ButtonColorFeedback", "Poke buttons change colour like the shapes",   ButtonFeedbackSetup.ApplyToMainScene, "MainScene"),
             new Step("RayCanvas",        "Ray clicking on Dashboard + WristMenu, longer rig rays", RayCanvasSetup.Apply, "ButtonColorFeedback"),
             new Step("PlaceholderAudio", "Import settings + assign Assets/Audio clips",       AudioSetup.Apply, "MainScene"),
+            new Step("ExtraGrabWiring",  "Wire each shape's extra HandGrabInteractable into ShapeObject", ExtraGrabWiring.Apply, "ShapePrefabs"),
         };
 
         /// <summary>Things the setup could not do in code. Written to SETUP-REPORT.md after each run.</summary>
