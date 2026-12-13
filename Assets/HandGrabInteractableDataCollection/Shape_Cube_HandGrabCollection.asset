@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c252863d3264814b8c34a1c4a2e762d, type: 3}
+  m_Name: Shape_Cube_HandGrabCollection
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.HandGrab.HandGrabInteractableDataCollection
+  _interactablesData:
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses:
+    - gripPose:
+        position: {x: -0.07898002, y: 0.018094273, z: -0.06925684}
+        rotation: {x: 0.03117192, y: 0.079005115, z: 0.1608452, w: 0.98331857}
+      handPose:
+        _handedness: 0
+        _fingersFreedom: 0200000002000000010000000100000000000000i
+        _jointRotations:
+        - {x: 0.11362181, y: 0.4319245, z: -0.66127855, w: 0.6026958}
+        - {x: 0.23484977, y: -0.048672926, z: 0.0813857, w: 0.96739495}
+        - {x: 0.32399604, y: 0.03037176, z: -0.07038473, w: 0.94294775}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.37720916, y: -0.0075900434, z: -0.03993865, w: 0.9252357}
+        - {x: 0.5110797, y: 0.007019654, z: 0.024853872, w: 0.85914546}
+        - {x: 0.2274549, y: -0.021607079, z: 0.017134877, w: 0.97339815}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.15258522, y: -0.062955976, z: 0.015073372, w: 0.9861681}
+        - {x: 0.44594133, y: 0.0011138845, z: 0.012932431, w: 0.8949682}
+        - {x: 0.17546736, y: 0.007118534, z: 0.06013592, w: 0.98262125}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.047391422, y: -0.11626884, z: 0.052963134, w: 0.99067193}
+        - {x: 0.38003746, y: 0.009979233, z: 0.04057618, w: 0.9240269}
+        - {x: 0.17520428, y: 0.029664394, z: 0.012800013, w: 0.984002}
+        - {x: 0.018311815, y: -0.14034289, z: 0.20703602, w: 0.96804184}
+        - {x: -0.026106276, y: -0.079426035, z: -0.095815085, w: 0.99188185}
+        - {x: 0.2133267, y: -0.033134915, z: 0.05660582, w: 0.97477674}
+        - {x: 0.046294298, y: 0.049080938, z: -0.0008866264, w: 0.997721}
+      scale: 0.76049864
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
